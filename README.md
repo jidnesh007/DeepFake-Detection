@@ -350,6 +350,7 @@ FakeXpose uses **input-gradient saliency** (a Grad-CAM variant) to highlight whi
 - **Blue** — low attention regions
 - Implemented via `tf.GradientTape` on the input tensor — avoids graph-splitting issues with EfficientNet loaded from `.h5`
 
+![GradCAM](/Grad.jpeg)
 ---
 
 ## 🛠️ Tech Stack
